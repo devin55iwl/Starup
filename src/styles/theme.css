@@ -1,0 +1,36 @@
+:root {
+  --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --brand: #4F46E5;
+  --brand-light: #818CF8;
+  --brand-dark: #3730A3;
+  --surface: #FFFFFF;
+  --surface-dim: #F8F9FB;
+  --surface-hover: #F1F3F7;
+  --border: #E5E7EB;
+  --text-primary: #111827;
+  --text-secondary: #6B7280;
+  --text-tertiary: #9CA3AF;
+  --success: #10B981;
+  --warning: #F59E0B;
+  --danger: #EF4444;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  html {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    margin: 0;
+    background: var(--surface-dim);
+    color: var(--text-primary);
+  }
+  ::selection {
+    background: rgba(79, 70, 229, 0.15);
+  }
+}
